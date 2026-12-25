@@ -25,5 +25,5 @@ frontend/dist/
 # IDE
 .vscode/
 .idea/
-# Uploaded documents
-backend/storage/uploads/
+# Runtime document storage (uploads and coverted files)
+/backend/storage/

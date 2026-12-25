@@ -1,0 +1,15 @@
+{
+  "project": "Knowlix AI",
+  "description": "Multimodal document question-answering platform",
+  "technologies": [
+    "Python",
+    "FastAPI",
+    "React",
+    "PostgreSQL"
+  ],
+  "statistics": {
+    "supported_formats": 10,
+    "maximum_file_size_mb": 100
+  },
+  "active": true
+}

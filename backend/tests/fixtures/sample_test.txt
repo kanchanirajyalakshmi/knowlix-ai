@@ -1,0 +1,3 @@
+Welcome to Knowlix AI!
+This is a text extraction test.
+We support plain text documents.
